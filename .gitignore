@@ -1,0 +1,18 @@
+# 1. Crear .gitignore para excluir archivos innecesarios
+@"
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+"@ | Out-File -Encoding utf8 .gitignore
+
+# 2. Ahora sí agregar todo
+git add .
+
+# 3. Commit
+git commit -m "first commit"
+
+# 4. Push
+git push -u origin main
